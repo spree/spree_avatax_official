@@ -15,7 +15,7 @@
 
 <h2>Introduction</h2>
 
-<p><img src="https://spreecommerce.org/wp-content/uploads/2019/11/AvalaraCertifiedBadge_Refunds.png" width="150" align="right"> <img src="https://spreecommerce.org/wp-content/uploads/2019/11/AvalaraCertifiedBadge_SalesTax.png" width="150" align="right"> Avalara AvaTax is a cloud-based solution automating transaction tax calculations and the tax filing process. Avalara provides real-time tax calculation using tax content from more than 12,000 US taxing jurisdictions and over 200 countries, ensuring your transaction tax is calculated based on the most current tax rules.</p>
+<p><img src="docs/images/AvalaraCertifiedBadge_Refunds.png" width="150" align="right"> <img src="docs/images/AvalaraCertifiedBadge_SalesTax.png" width="150" align="right"> Avalara AvaTax is a cloud-based solution automating transaction tax calculations and the tax filing process. Avalara provides real-time tax calculation using tax content from more than 12,000 US taxing jurisdictions and over 200 countries, ensuring your transaction tax is calculated based on the most current tax rules.</p>
 
 <h2>Maintenance &amp; support</h2>
 
